@@ -1,0 +1,1217 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Import style -->
+  <link rel="stylesheet" href="../index.css" />
+  <link rel="stylesheet" href="../prettify.css" />
+  <!-- Import Vue 3 -->
+  <script src="../vue.global.prod.js"></script>
+  <!-- Import component library -->
+  <script src="../index.full.min.js"></script>
+  <script src="../prettify.js"></script>
+  <meta charset="UTF-8">
+  <title>Coverage</title>
+</head>
+
+<body>
+  <div id="app" class="common-layout">
+    <el-container>
+      <el-header>
+        <el-row :gutter="10">
+          <el-col :span="5">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <el-link type="primary" :href="relativeHome">
+                    <h2>&lt;</h2>
+                  </el-link>
+                </el-text></div>
+              <div><el-text class="mx-1 "><h2>{{title}}</h2></el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info"></el-text></div>
+            </el-space>
+          </el-col>
+          <el-col :span="3">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <h2>{{file.summary.functions.pct}}%</h2>
+                </el-text></div>
+              <div><el-text class="mx-1 ">Functions</el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info">{{file.summary.functions.covered}}/{{file.summary.functions.total}}</el-text></div>
+            </el-space>
+          </el-col>
+          <el-col :span="3">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <h2>{{file.summary.branches.pct}}%</h2>
+                </el-text></div>
+              <div><el-text class="mx-1 ">Branches</el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info">{{file.summary.branches.covered}}/{{file.summary.branches.total}}</el-text></div>
+            </el-space>
+          </el-col>
+          <el-col :span="3">
+            <el-space :size="size" spacer="">
+              <div><el-text class="mx-1 ">
+                  <h2>{{file.summary.lines.pct}}%</h2>
+                </el-text></div>
+              <div><el-text class="mx-1 ">Lines</el-text></div>
+              <div><el-text class="mx-1 "
+                  type="info">{{file.summary.lines.covered}}/{{file.summary.lines.total}}</el-text></div>
+            </el-space>
+          </el-col>
+        </el-row>
+        <el-divider />
+      </el-header>
+      <el-main>
+        <el-row>
+        </el-row>
+        <pre>
+          <table class="coverage">
+            <tr>
+              <td class="line-count quiet">
+                <pre class="prettyprint lang-js">
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">31x</span>
+<span class="cline-any cline-yes">31x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+                </pre>
+        </td>
+        <td class="text">
+          <pre class="prettyprint linenums lang-js">
+import { LayoutObject } from &#39;../model/LayoutObject&#39;; 
+import { Scheme } from &#39;../model/Scheme&#39;; 
+import { AppSettings, Workspace } from &#39;../model/Workspace&#39;; 
+import { 
+  BaseMapKind, CANVAS_HEIGHT, CANVAS_WIDTH, GRID_SIZE, LayerAction, MAX_SCHEMES, 
+  MAX_UNDO_STEPS, MIN_SCALE, MAX_SCALE, ObjectKind, objectSpecOf, OpCode, 
+  OperationResult, ROTATION_STEP 
+} from &#39;../model/Types&#39;; 
+import { Command, CommandStack } from &#39;../engine/CommandStack&#39;; 
+import { 
+  clampPosition, clampRatio, rotateBy, snapToGrid 
+} from &#39;../engine/Geometry&#39;; 
+import { findOverlaps } from &#39;../engine/LayoutValidator&#39;; 
+ 
+/** 一条快照命令：保存操作前后的完整工作区，execute/undo 都只是替换引用。 */ 
+class SnapshotCommand implements Command { 
+  label: string; 
+  private before: Workspace; 
+  private after: Workspace; 
+  private apply: (workspace: Workspace) =&gt; void; 
+ 
+  constructor(label: string, before: Workspace, after: Workspace, 
+    apply: (workspace: Workspace) =&gt; void) { 
+    this.label = label; 
+    this.before = before; 
+    this.after = after; 
+    this.apply = apply; 
+  } 
+ 
+  execute(): void { 
+    this.apply(this.after.clone()); 
+  } 
+ 
+  undo(): void { 
+    this.apply(this.before.clone()); 
+  } 
+} 
+ 
+/** 
+ * 编辑器状态与命令入口。 
+ * 页面只负责手势/布局，所有业务判断（边界、缩放、图层、撤销）都在这里完成。 
+ */ 
+export class EditorViewModel { 
+  private workspace: Workspace; 
+  private stack: CommandStack; 
+  private selectedId: string; 
+  private idCounter: number; 
+ 
+  constructor(workspace: Workspace) { 
+    this.workspace = workspace; 
+    this.stack = new CommandStack(MAX_UNDO_STEPS); 
+    this.selectedId = &#39;&#39;; 
+    this.idCounter = 0; 
+  } 
+ 
+  getWorkspace(): Workspace { 
+    return this.workspace; 
+  } 
+ 
+  loadWorkspace(workspace: Workspace): void { 
+    this.workspace = workspace; 
+    this.stack.clear(); 
+    this.selectedId = &#39;&#39;; 
+  } 
+ 
+  activeScheme(): Scheme | null { 
+    return this.workspace.activeScheme(); 
+  } 
+ 
+  getSelectedId(): string { 
+    return this.selectedId; 
+  } 
+ 
+  selectedObject(): LayoutObject | null { 
+    const scheme: Scheme | null = this.activeScheme(); 
+    if (scheme === null) { 
+      return null; 
+    } 
+    return scheme.findObject(this.selectedId); 
+  } 
+ 
+  select(id: string): boolean { 
+    const scheme: Scheme | null = this.activeScheme(); 
+    if (scheme === null || scheme.findObject(id) === null) { 
+      return false; 
+    } 
+    this.selectedId = id; 
+    return true; 
+  } 
+ 
+  clearSelection(): void { 
+    this.selectedId = &#39;&#39;; 
+  } 
+ 
+  private nextObjectId(): string { 
+    this.idCounter++; 
+    return &#39;obj_&#39; + Date.now().toString() + &#39;_&#39; + this.idCounter.toString(); 
+  } 
+ 
+  private touch(scheme: Scheme): void { 
+    scheme.updatedAt = Date.now(); 
+  } 
+ 
+  private applySnapshot(workspace: Workspace): void { 
+    this.workspace = workspace; 
+    if (this.selectedId.length &gt; 0) { 
+      const scheme: Scheme | null = this.workspace.activeScheme(); 
+      if (scheme === null || scheme.findObject(this.selectedId) === null) { 
+        this.selectedId = &#39;&#39;; 
+      } 
+    } 
+  } 
+ 
+  private commit(label: string, before: Workspace): void { 
+    const after: Workspace = this.workspace.clone(); 
+    const command: SnapshotCommand = new SnapshotCommand(label, before, after, 
+      (workspace: Workspace): void =&gt; { 
+        this.applySnapshot(workspace); 
+      }); 
+    this.stack.push(command); 
+  } 
+ 
+  undo(): boolean { 
+    const changed: boolean = this.stack.undo(); 
+    this.applySelectionValidity(); 
+    return changed; 
+  } 
+ 
+  redo(): boolean { 
+    const changed: boolean = this.stack.redo(); 
+    this.applySelectionValidity(); 
+    return changed; 
+  } 
+ 
+  private applySelectionValidity(): void { 
+    const scheme: Scheme | null = this.activeScheme(); 
+    if (scheme === null || scheme.findObject(this.selectedId) === null) { 
+      this.selectedId = &#39;&#39;; 
+    } 
+  } 
+ 
+  canUndo(): boolean { 
+    return this.stack.canUndo(); 
+  } 
+ 
+  canRedo(): boolean { 
+    return this.stack.canRedo(); 
+  } 
+ 
+  undoCount(): number { 
+    return this.stack.undoCount(); 
+  } 
+ 
+  redoCount(): number { 
+    return this.stack.redoCount(); 
+  } 
+ 
+  undoLabel(): string { 
+    return this.stack.undoLabel(); 
+  } 
+ 
+  redoLabel(): string { 
+    return this.stack.redoLabel(); 
+  } 
+ 
+  clearHistory(): void { 
+    this.stack.clear(); 
+  } 
+ 
+  addObject(kind: ObjectKind): boolean { 
+    const scheme: Scheme | null = this.activeScheme(); 
+    if (scheme === null) { 
+      return false; 
+    } 
+    const before: Workspace = this.workspace.clone(); 
+    const spec = objectSpecOf(kind); 
+    const width: number = spec.defaultWidth; 
+    const height: number = spec.defaultHeight; 
+    const rawX: number = (CANVAS_WIDTH - width) / 2; 
+    const rawY: number = CANVAS_HEIGHT * 0.62 - height / 2; 
+    const x: number = snapToGrid(rawX, this.workspace.settings.gridSnap, GRID_SIZE); 
+    const y: number = snapToGrid(rawY, this.workspace.settings.gridSnap, GRID_SIZE); 
+    const pos = clampPosition(x, y, width, height, 0, CANVAS_WIDTH, CANVAS_HEIGHT); 
+    const object: LayoutObject = new LayoutObject(this.nextObjectId(), kind, spec.name, 
+      pos.x, pos.y, width, height, 0, true, scheme.nextZIndex(), spec.color); 
+    scheme.objects.push(object); 
+    this.touch(scheme); 
+    this.selectedId = object.id; 
+    this.commit(&#39;添加 &#39; + spec.name, before); 
+    return true; 
+  } 
+ 
+  moveObject(id: string, x: number, y: number): boolean { 
+    const scheme: Scheme | null = this.activeScheme(); 
+    if (scheme === null) { 
+      return false; 
+    } 
+    const object: LayoutObject | null = scheme.findObject(id); 
+    if (object === null) { 
+      return false; 
+    } 
+    const before: Workspace = this.workspace.clone(); 
+    const snappedX: number = snapToGrid(x, this.workspace.settings.gridSnap, GRID_SIZE); 
+    const snappedY: number = snapToGrid(y, this.workspace.settings.gridSnap, GRID_SIZE); 
+    const pos = clampPosition(snappedX, snappedY, object.width, object.height, 
+      object.rotation, CANVAS_WIDTH, CANVAS_HEIGHT); 
+    if (Math.abs(pos.x - object.x) &lt; 0.01 &amp;&amp; Math.abs(pos.y - object.y) &lt; 0.01) { 
+      return true; 
+    } 
+    object.x = pos.x; 
+    object.y = pos.y; 
+    this.touch(scheme); 
+    this.commit(&#39;移动 &#39; + object.name, before); 
+    return true; 
+  } 
+ 
+  /** targetWidth 是手势结束时的实际宽度；按默认宽高比重新计算，并钳制 0.5×–2.0×。 */ 
+  resizeObject(id: string, targetWidth: number): boolean { 
+    const scheme: Scheme | null = this.activeScheme(); 
+    if (scheme === null) { 
+      return false; 
+    } 
+    const object: LayoutObject | null = scheme.findObject(id); 
+    if (object === null) { 
+      return false; 
+    } 
+    const spec = objectSpecOf(object.kind); 
+    const ratio: number = clampRatio(targetWidth / spec.defaultWidth, MIN_SCALE, MAX_SCALE); 
+    const width: number = spec.defaultWidth * ratio; 
+    const height: number = spec.defaultHeight * ratio; 
+    const before: Workspace = this.workspace.clone(); 
+    object.width = width; 
+    object.height = height; 
+    const pos = clampPosition(object.x, object.y, width, height, object.rotation, 
+      CANVAS_WIDTH, CANVAS_HEIGHT); 
+    object.x = pos.x; 
+    object.y = pos.y; 
+    this.touch(scheme); 
+    this.commit(&#39;缩放 &#39; + object.name, before); 
+    return true; 
+  } 
+ 
+  rotateObjectBy(id: string, delta: number): boolean { 
+    const scheme: Scheme | null = this.activeScheme(); 
+    if (scheme === null) { 
+      return false; 
+    } 
+    const object: LayoutObject | null = scheme.findObject(id); 
+    if (object === null) { 
+      return false; 
+    } 
+    const spec = objectSpecOf(object.kind); 
+    if (!spec.rotatable) { 
+      return false; 
+    } 
+    const before: Workspace = this.workspace.clone(); 
+    const rotation: number = rotateBy(object.rotation, delta); 
+    const pos = clampPosition(object.x, object.y, object.width, object.height, rotation, 
+      CANVAS_WIDTH, CANVAS_HEIGHT); 
+    object.rotation = rotation; 
+    object.x = pos.x; 
+    object.y = pos.y; 
+    this.touch(scheme); 
+    this.commit(&#39;旋转 &#39; + object.name, before); 
+    return true; 
+  } 
+ 
+  rotateSelectedByStep(deltaStep: number): boolean { 
+    return this.rotateObjectBy(this.selectedId, deltaStep * ROTATION_STEP); 
+  } 
+ 
+  deleteObject(id: string): boolean { 
+    const scheme: Scheme | null = this.activeScheme(); 
+    if (scheme === null) { 
+      return false; 
+    } 
+    const index: number = this.indexOfObject(scheme, id); 
+    if (index &lt; 0) { 
+      return false; 
+    } 
+    const before: Workspace = this.workspace.clone(); 
+    const removed: LayoutObject[] = scheme.objects.splice(index, 1); 
+    if (removed.length === 0) { 
+      return false; 
+    } 
+    scheme.normalizeZ(); 
+    this.touch(scheme); 
+    if (this.selectedId === id) { 
+      this.selectedId = &#39;&#39;; 
+    } 
+    this.commit(&#39;删除 &#39; + removed[0].name, before); 
+    return true; 
+  } 
+ 
+  private indexOfObject(scheme: Scheme, id: string): number { 
+    for (let i = 0; i &lt; scheme.objects.length; i++) { 
+      if (scheme.objects[i].id === id) { 
+        return i; 
+      } 
+    } 
+    return -1; 
+  } 
+ 
+  moveLayer(id: string, action: LayerAction): boolean { 
+    const scheme: Scheme | null = this.activeScheme(); 
+    if (scheme === null) { 
+      return false; 
+    } 
+    scheme.objects = scheme.orderedObjects(); 
+    const index: number = this.indexOfObject(scheme, id); 
+    if (index &lt; 0) { 
+      return false; 
+    } 
+    const length: number = scheme.objects.length; 
+    let finalIndex: number = index; 
+    if (action === LayerAction.UP) { 
+      finalIndex = Math.min(index + 1, length - 1); 
+    } else if (action === LayerAction.DOWN) { 
+      finalIndex = Math.max(index - 1, 0); 
+    } else if (action === LayerAction.TOP) { 
+      finalIndex = length - 1; 
+    } else { 
+      finalIndex = 0; 
+    } 
+    if (finalIndex === index) { 
+      return false; 
+    } 
+    const before: Workspace = this.workspace.clone(); 
+    const moving: LayoutObject[] = scheme.objects.splice(index, 1); 
+    if (moving.length === 0) { 
+      return false; 
+    } 
+    scheme.objects.splice(finalIndex, 0, moving[0]); 
+    scheme.normalizeZ(); 
+    this.touch(scheme); 
+    this.commit(&#39;图层调整 &#39; + moving[0].name, before); 
+    return true; 
+  } 
+ 
+  toggleVisibility(id: string): boolean { 
+    const scheme: Scheme | null = this.activeScheme(); 
+    if (scheme === null) { 
+      return false; 
+    } 
+    const object: LayoutObject | null = scheme.findObject(id); 
+    if (object === null) { 
+      return false; 
+    } 
+    const before: Workspace = this.workspace.clone(); 
+    object.visible = !object.visible; 
+    this.touch(scheme); 
+    this.commit((object.visible ? &#39;显示 &#39; : &#39;隐藏 &#39;) + object.name, before); 
+    return true; 
+  } 
+ 
+  renameScheme(id: string, name: string): OperationResult { 
+    const scheme: Scheme | null = this.workspace.findScheme(id); 
+    if (scheme === null) { 
+      return { ok: false, code: OpCode.NOT_FOUND, message: &#39;方案不存在&#39; }; 
+    } 
+    const trimmed: string = name.trim(); 
+    if (trimmed.length === 0) { 
+      return { ok: false, code: OpCode.INVALID_NAME, message: &#39;方案名不能为空&#39; }; 
+    } 
+    if (trimmed.length &gt; 16) { 
+      return { ok: false, code: OpCode.INVALID_NAME, message: &#39;方案名最多 16 个字&#39; }; 
+    } 
+    scheme.name = trimmed; 
+    scheme.updatedAt = Date.now(); 
+    return { ok: true, code: OpCode.OK, message: &#39;已重命名为「&#39; + trimmed + &#39;」&#39; }; 
+  } 
+ 
+  createScheme(baseMap: BaseMapKind, name: string): OperationResult { 
+    if (this.workspace.schemes.length &gt;= MAX_SCHEMES) { 
+      return { ok: false, code: OpCode.LIMIT_REACHED, message: &#39;最多保留 3 份方案，请先删除一份&#39; }; 
+    } 
+    const trimmed: string = name.trim(); 
+    if (trimmed.length === 0) { 
+      return { ok: false, code: OpCode.INVALID_NAME, message: &#39;请给方案起一个名字&#39; }; 
+    } 
+    if (trimmed.length &gt; 16) { 
+      return { ok: false, code: OpCode.INVALID_NAME, message: &#39;方案名最多 16 个字&#39; }; 
+    } 
+    const now: number = Date.now(); 
+    const id: string = &#39;scheme_&#39; + now.toString() + &#39;_&#39; + this.workspace.schemes.length.toString(); 
+    const scheme: Scheme = new Scheme(id, trimmed, baseMap, [], now, now); 
+    this.workspace.schemes.push(scheme); 
+    this.workspace.activeSchemeId = id; 
+    this.selectedId = &#39;&#39;; 
+    this.stack.clear(); 
+    return { ok: true, code: OpCode.OK, message: &#39;已新建方案「&#39; + trimmed + &#39;」&#39; }; 
+  } 
+ 
+  duplicateScheme(id: string): OperationResult { 
+    if (this.workspace.schemes.length &gt;= MAX_SCHEMES) { 
+      return { ok: false, code: OpCode.LIMIT_REACHED, message: &#39;最多保留 3 份方案，无法复制&#39; }; 
+    } 
+    const source: Scheme | null = this.workspace.findScheme(id); 
+    if (source === null) { 
+      return { ok: false, code: OpCode.NOT_FOUND, message: &#39;要复制的方案不存在&#39; }; 
+    } 
+    const now: number = Date.now(); 
+    const copy: Scheme = source.clone(); 
+    copy.id = &#39;scheme_&#39; + now.toString() + &#39;_copy&#39;; 
+    copy.name = source.name + &#39; 副本&#39;; 
+    copy.createdAt = now; 
+    copy.updatedAt = now; 
+    for (let i = 0; i &lt; copy.objects.length; i++) { 
+      copy.objects[i].id = &#39;obj_copy_&#39; + now.toString() + &#39;_&#39; + i.toString(); 
+      copy.objects[i].zIndex = i; 
+    } 
+    this.workspace.schemes.push(copy); 
+    this.workspace.activeSchemeId = copy.id; 
+    this.selectedId = &#39;&#39;; 
+    this.stack.clear(); 
+    return { ok: true, code: OpCode.OK, message: &#39;已复制为「&#39; + copy.name + &#39;」&#39; }; 
+  } 
+ 
+  deleteScheme(id: string): OperationResult { 
+    if (this.workspace.schemes.length &lt;= 1) { 
+      return { ok: false, code: OpCode.LAST_SCHEME, message: &#39;至少保留一份方案&#39; }; 
+    } 
+    const index: number = this.schemeIndex(id); 
+    if (index &lt; 0) { 
+      return { ok: false, code: OpCode.NOT_FOUND, message: &#39;方案不存在&#39; }; 
+    } 
+    this.workspace.schemes.splice(index, 1); 
+    if (this.workspace.activeSchemeId === id) { 
+      this.workspace.activeSchemeId = this.workspace.schemes[0].id; 
+    } 
+    this.selectedId = &#39;&#39;; 
+    this.stack.clear(); 
+    return { ok: true, code: OpCode.OK, message: &#39;方案已删除&#39; }; 
+  } 
+ 
+  switchScheme(id: string): boolean { 
+    if (this.workspace.findScheme(id) === null) { 
+      return false; 
+    } 
+    this.workspace.activeSchemeId = id; 
+    this.selectedId = &#39;&#39;; 
+    this.stack.clear(); 
+    return true; 
+  } 
+ 
+  private schemeIndex(id: string): number { 
+    for (let i = 0; i &lt; this.workspace.schemes.length; i++) { 
+      if (this.workspace.schemes[i].id === id) { 
+        return i; 
+      } 
+    } 
+    return -1; 
+  } 
+ 
+  setGridSnap(enabled: boolean): void { 
+    this.workspace.settings.gridSnap = enabled; 
+  } 
+ 
+  setShowGrid(enabled: boolean): void { 
+    this.workspace.settings.showGrid = enabled; 
+  } 
+ 
+  setDefaultBaseMap(kind: BaseMapKind): void { 
+    this.workspace.settings.defaultBaseMap = kind; 
+  } 
+ 
+  updateSettings(settings: AppSettings): void { 
+    this.workspace.settings = settings; 
+  } 
+ 
+  applyDefaultBaseMap(): OperationResult { 
+    const scheme: Scheme | null = this.activeScheme(); 
+    if (scheme === null) { 
+      return { ok: false, code: OpCode.NOT_FOUND, message: &#39;当前没有方案&#39; }; 
+    } 
+    scheme.baseMap = this.workspace.settings.defaultBaseMap; 
+    scheme.updatedAt = Date.now(); 
+    return { ok: true, code: OpCode.OK, message: &#39;已套用默认底图&#39; }; 
+  } 
+ 
+  overlapCount(): number { 
+    const scheme: Scheme | null = this.activeScheme(); 
+    if (scheme === null) { 
+      return 0; 
+    } 
+    return findOverlaps(scheme.objects).length; 
+  } 
+ 
+  resetToDemo(workspace: Workspace): void { 
+    this.workspace = workspace; 
+    this.stack.clear(); 
+    this.selectedId = &#39;&#39;; 
+  } 
+} 
+
+              </pre>
+        </td>
+        </tr>
+        </table>
+        </pre>
+      </el-main>
+      <el-footer align="middle" class="footer">
+        Code coverage generated by <el-link href="https://github.com/SMAT-Lab/bjc" type="primary"
+          target="_blank">bjc</el-link> at {{date}}
+      </el-footer>
+    </el-container>
+  </div>
+</body>
+
+<script>
+  const App = {
+    data() {
+      return {"date":"Wed Dec 02 2026 23:23:30 GMT+0800 (China Standard Time)","file":{"version":"bjc v1.0.0","versionCode":10000,"path":"/Users/yushu/DevEcoStudioProjects/SpaceWorkshop/entry/src/main/ets/viewmodel/EditorViewModel.ets","hash":"63e9cd3a4e703a1763113c583256b6a5f356095a70c514c9372c4228cd06336e","lineCnt":495,"count":0,"projectPath":"/Users/yushu/DevEcoStudioProjects/SpaceWorkshop","projectPathHash":"67df556c140e5fdcee7f5596b12bd534d83647f9490c4efb4d7a2fa602972439","functions":[{"name":"anonymous_0","count":0,"regions":[{"startLoc":{"line":20,"col":18},"endLoc":{"line":20,"col":48},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":0},{"name":"SnapshotCommand.constructor","count":8,"regions":[{"startLoc":{"line":22,"col":3},"endLoc":{"line":28,"col":4},"count":8,"ignored":0},{"startLoc":{"line":24,"col":5},"endLoc":{"line":28,"col":4},"count":8,"ignored":0}],"branches":[],"ignored":0,"index":1},{"name":"anonymous_1","count":0,"regions":[{"startLoc":{"line":23,"col":12},"endLoc":{"line":23,"col":42},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":2},{"name":"SnapshotCommand.execute","count":9,"regions":[{"startLoc":{"line":30,"col":3},"endLoc":{"line":32,"col":4},"count":9,"ignored":0},{"startLoc":{"line":31,"col":5},"endLoc":{"line":32,"col":4},"count":9,"ignored":0}],"branches":[],"ignored":0,"index":3},{"name":"SnapshotCommand.undo","count":3,"regions":[{"startLoc":{"line":34,"col":3},"endLoc":{"line":36,"col":4},"count":3,"ignored":0},{"startLoc":{"line":35,"col":5},"endLoc":{"line":36,"col":4},"count":3,"ignored":0}],"branches":[],"ignored":0,"index":4},{"name":"EditorViewModel.constructor","count":9,"regions":[{"startLoc":{"line":49,"col":3},"endLoc":{"line":54,"col":4},"count":9,"ignored":0},{"startLoc":{"line":50,"col":5},"endLoc":{"line":54,"col":4},"count":9,"ignored":0}],"branches":[],"ignored":0,"index":5},{"name":"EditorViewModel.getWorkspace","count":1,"regions":[{"startLoc":{"line":56,"col":3},"endLoc":{"line":58,"col":4},"count":1,"ignored":0},{"startLoc":{"line":57,"col":5},"endLoc":{"line":58,"col":4},"count":1,"ignored":0}],"branches":[],"ignored":0,"index":6},{"name":"EditorViewModel.loadWorkspace","count":0,"regions":[{"startLoc":{"line":60,"col":3},"endLoc":{"line":64,"col":4},"count":0,"ignored":0},{"startLoc":{"line":61,"col":5},"endLoc":{"line":64,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":7},{"name":"EditorViewModel.activeScheme","count":31,"regions":[{"startLoc":{"line":66,"col":3},"endLoc":{"line":68,"col":4},"count":31,"ignored":0},{"startLoc":{"line":67,"col":5},"endLoc":{"line":68,"col":4},"count":31,"ignored":0}],"branches":[],"ignored":0,"index":8},{"name":"EditorViewModel.getSelectedId","count":0,"regions":[{"startLoc":{"line":70,"col":3},"endLoc":{"line":72,"col":4},"count":0,"ignored":0},{"startLoc":{"line":71,"col":5},"endLoc":{"line":72,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":9},{"name":"EditorViewModel.selectedObject","count":2,"regions":[{"startLoc":{"line":74,"col":3},"endLoc":{"line":80,"col":4},"count":2,"ignored":0},{"startLoc":{"line":76,"col":26},"endLoc":{"line":78,"col":6},"count":0,"ignored":0},{"startLoc":{"line":79,"col":5},"endLoc":{"line":80,"col":4},"count":2,"ignored":0}],"branches":[{"startLoc":{"line":76,"col":9},"endLoc":{"line":76,"col":24},"trueCount":0,"falseCount":2,"group":[],"ignored":0}],"ignored":0,"index":10},{"name":"EditorViewModel.select","count":0,"regions":[{"startLoc":{"line":82,"col":3},"endLoc":{"line":89,"col":4},"count":0,"ignored":0},{"startLoc":{"line":84,"col":60},"endLoc":{"line":86,"col":6},"count":0,"ignored":0},{"startLoc":{"line":87,"col":5},"endLoc":{"line":89,"col":4},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":84,"col":9},"endLoc":{"line":84,"col":58},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":11},{"name":"EditorViewModel.clearSelection","count":0,"regions":[{"startLoc":{"line":91,"col":3},"endLoc":{"line":93,"col":4},"count":0,"ignored":0},{"startLoc":{"line":92,"col":5},"endLoc":{"line":93,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":12},{"name":"EditorViewModel.nextObjectId","count":3,"regions":[{"startLoc":{"line":95,"col":3},"endLoc":{"line":98,"col":4},"count":3,"ignored":0},{"startLoc":{"line":96,"col":5},"endLoc":{"line":98,"col":4},"count":3,"ignored":0}],"branches":[],"ignored":0,"index":13},{"name":"EditorViewModel.touch","count":8,"regions":[{"startLoc":{"line":100,"col":3},"endLoc":{"line":102,"col":4},"count":8,"ignored":0},{"startLoc":{"line":101,"col":5},"endLoc":{"line":102,"col":4},"count":8,"ignored":0}],"branches":[],"ignored":0,"index":14},{"name":"EditorViewModel.applySnapshot","count":12,"regions":[{"startLoc":{"line":104,"col":3},"endLoc":{"line":112,"col":4},"count":12,"ignored":0},{"startLoc":{"line":106,"col":37},"endLoc":{"line":111,"col":6},"count":4,"ignored":0},{"startLoc":{"line":108,"col":75},"endLoc":{"line":110,"col":8},"count":1,"ignored":0}],"branches":[{"startLoc":{"line":106,"col":9},"endLoc":{"line":106,"col":35},"trueCount":4,"falseCount":8,"group":[],"ignored":0},{"startLoc":{"line":108,"col":11},"endLoc":{"line":108,"col":73},"trueCount":1,"falseCount":3,"group":[],"ignored":0}],"ignored":0,"index":15},{"name":"EditorViewModel.commit","count":8,"regions":[{"startLoc":{"line":114,"col":3},"endLoc":{"line":121,"col":4},"count":8,"ignored":0},{"startLoc":{"line":115,"col":5},"endLoc":{"line":121,"col":4},"count":8,"ignored":0}],"branches":[],"ignored":0,"index":16},{"name":"anonymous_2","count":12,"regions":[{"startLoc":{"line":117,"col":7},"endLoc":{"line":119,"col":8},"count":12,"ignored":0},{"startLoc":{"line":118,"col":9},"endLoc":{"line":119,"col":8},"count":12,"ignored":0}],"branches":[],"ignored":0,"index":17},{"name":"EditorViewModel.undo","count":3,"regions":[{"startLoc":{"line":123,"col":3},"endLoc":{"line":127,"col":4},"count":3,"ignored":0},{"startLoc":{"line":124,"col":5},"endLoc":{"line":127,"col":4},"count":3,"ignored":0}],"branches":[],"ignored":0,"index":18},{"name":"EditorViewModel.redo","count":1,"regions":[{"startLoc":{"line":129,"col":3},"endLoc":{"line":133,"col":4},"count":1,"ignored":0},{"startLoc":{"line":130,"col":5},"endLoc":{"line":133,"col":4},"count":1,"ignored":0}],"branches":[],"ignored":0,"index":19},{"name":"EditorViewModel.applySelectionValidity","count":4,"regions":[{"startLoc":{"line":135,"col":3},"endLoc":{"line":140,"col":4},"count":4,"ignored":0},{"startLoc":{"line":137,"col":73},"endLoc":{"line":139,"col":6},"count":4,"ignored":0}],"branches":[{"startLoc":{"line":137,"col":9},"endLoc":{"line":137,"col":71},"trueCount":4,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":20},{"name":"EditorViewModel.canUndo","count":0,"regions":[{"startLoc":{"line":142,"col":3},"endLoc":{"line":144,"col":4},"count":0,"ignored":0},{"startLoc":{"line":143,"col":5},"endLoc":{"line":144,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":21},{"name":"EditorViewModel.canRedo","count":0,"regions":[{"startLoc":{"line":146,"col":3},"endLoc":{"line":148,"col":4},"count":0,"ignored":0},{"startLoc":{"line":147,"col":5},"endLoc":{"line":148,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":22},{"name":"EditorViewModel.undoCount","count":1,"regions":[{"startLoc":{"line":150,"col":3},"endLoc":{"line":152,"col":4},"count":1,"ignored":0},{"startLoc":{"line":151,"col":5},"endLoc":{"line":152,"col":4},"count":1,"ignored":0}],"branches":[],"ignored":0,"index":23},{"name":"EditorViewModel.redoCount","count":1,"regions":[{"startLoc":{"line":154,"col":3},"endLoc":{"line":156,"col":4},"count":1,"ignored":0},{"startLoc":{"line":155,"col":5},"endLoc":{"line":156,"col":4},"count":1,"ignored":0}],"branches":[],"ignored":0,"index":24},{"name":"EditorViewModel.undoLabel","count":0,"regions":[{"startLoc":{"line":158,"col":3},"endLoc":{"line":160,"col":4},"count":0,"ignored":0},{"startLoc":{"line":159,"col":5},"endLoc":{"line":160,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":25},{"name":"EditorViewModel.redoLabel","count":0,"regions":[{"startLoc":{"line":162,"col":3},"endLoc":{"line":164,"col":4},"count":0,"ignored":0},{"startLoc":{"line":163,"col":5},"endLoc":{"line":164,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":26},{"name":"EditorViewModel.clearHistory","count":0,"regions":[{"startLoc":{"line":166,"col":3},"endLoc":{"line":168,"col":4},"count":0,"ignored":0},{"startLoc":{"line":167,"col":5},"endLoc":{"line":168,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":27},{"name":"EditorViewModel.addObject","count":3,"regions":[{"startLoc":{"line":170,"col":3},"endLoc":{"line":191,"col":4},"count":3,"ignored":0},{"startLoc":{"line":175,"col":5},"endLoc":{"line":191,"col":4},"count":3,"ignored":0},{"startLoc":{"line":172,"col":26},"endLoc":{"line":174,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":172,"col":9},"endLoc":{"line":172,"col":24},"trueCount":0,"falseCount":3,"group":[],"ignored":0}],"ignored":0,"index":28},{"name":"EditorViewModel.moveObject","count":2,"regions":[{"startLoc":{"line":193,"col":3},"endLoc":{"line":215,"col":4},"count":2,"ignored":0},{"startLoc":{"line":210,"col":5},"endLoc":{"line":215,"col":4},"count":2,"ignored":0},{"startLoc":{"line":195,"col":26},"endLoc":{"line":197,"col":6},"count":0,"ignored":0},{"startLoc":{"line":199,"col":26},"endLoc":{"line":201,"col":6},"count":0,"ignored":0},{"startLoc":{"line":207,"col":81},"endLoc":{"line":209,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":195,"col":9},"endLoc":{"line":195,"col":24},"trueCount":0,"falseCount":2,"group":[],"ignored":0},{"startLoc":{"line":199,"col":9},"endLoc":{"line":199,"col":24},"trueCount":0,"falseCount":2,"group":[],"ignored":0},{"startLoc":{"line":207,"col":9},"endLoc":{"line":207,"col":79},"trueCount":0,"falseCount":2,"group":[],"ignored":0}],"ignored":0,"index":29},{"name":"EditorViewModel.resizeObject","count":1,"regions":[{"startLoc":{"line":218,"col":3},"endLoc":{"line":241,"col":4},"count":1,"ignored":0},{"startLoc":{"line":227,"col":5},"endLoc":{"line":241,"col":4},"count":1,"ignored":0},{"startLoc":{"line":220,"col":26},"endLoc":{"line":222,"col":6},"count":0,"ignored":0},{"startLoc":{"line":224,"col":26},"endLoc":{"line":226,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":220,"col":9},"endLoc":{"line":220,"col":24},"trueCount":0,"falseCount":1,"group":[],"ignored":0},{"startLoc":{"line":224,"col":9},"endLoc":{"line":224,"col":24},"trueCount":0,"falseCount":1,"group":[],"ignored":0}],"ignored":0,"index":30},{"name":"EditorViewModel.rotateObjectBy","count":2,"regions":[{"startLoc":{"line":243,"col":3},"endLoc":{"line":266,"col":4},"count":2,"ignored":0},{"startLoc":{"line":256,"col":5},"endLoc":{"line":266,"col":4},"count":1,"ignored":0},{"startLoc":{"line":245,"col":26},"endLoc":{"line":247,"col":6},"count":0,"ignored":0},{"startLoc":{"line":249,"col":26},"endLoc":{"line":251,"col":6},"count":0,"ignored":0},{"startLoc":{"line":253,"col":26},"endLoc":{"line":255,"col":6},"count":1,"ignored":0}],"branches":[{"startLoc":{"line":245,"col":9},"endLoc":{"line":245,"col":24},"trueCount":0,"falseCount":2,"group":[],"ignored":0},{"startLoc":{"line":249,"col":9},"endLoc":{"line":249,"col":24},"trueCount":0,"falseCount":2,"group":[],"ignored":0},{"startLoc":{"line":253,"col":9},"endLoc":{"line":253,"col":24},"trueCount":1,"falseCount":1,"group":[],"ignored":0}],"ignored":0,"index":31},{"name":"EditorViewModel.rotateSelectedByStep","count":0,"regions":[{"startLoc":{"line":268,"col":3},"endLoc":{"line":270,"col":4},"count":0,"ignored":0},{"startLoc":{"line":269,"col":5},"endLoc":{"line":270,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":32},{"name":"EditorViewModel.deleteObject","count":1,"regions":[{"startLoc":{"line":272,"col":3},"endLoc":{"line":293,"col":4},"count":1,"ignored":0},{"startLoc":{"line":274,"col":26},"endLoc":{"line":276,"col":6},"count":0,"ignored":0},{"startLoc":{"line":278,"col":20},"endLoc":{"line":280,"col":6},"count":1,"ignored":0},{"startLoc":{"line":283,"col":31},"endLoc":{"line":285,"col":6},"count":0,"ignored":0},{"startLoc":{"line":288,"col":33},"endLoc":{"line":290,"col":6},"count":0,"ignored":0},{"startLoc":{"line":291,"col":5},"endLoc":{"line":293,"col":4},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":274,"col":9},"endLoc":{"line":274,"col":24},"trueCount":0,"falseCount":1,"group":[],"ignored":0},{"startLoc":{"line":278,"col":9},"endLoc":{"line":278,"col":18},"trueCount":1,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":283,"col":9},"endLoc":{"line":283,"col":29},"trueCount":0,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":288,"col":9},"endLoc":{"line":288,"col":31},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":33},{"name":"EditorViewModel.indexOfObject","count":2,"regions":[{"startLoc":{"line":295,"col":3},"endLoc":{"line":302,"col":4},"count":2,"ignored":0},{"startLoc":{"line":296,"col":5},"endLoc":{"line":300,"col":6},"count":9,"ignored":0},{"startLoc":{"line":297,"col":40},"endLoc":{"line":299,"col":8},"count":1,"ignored":0},{"startLoc":{"line":301,"col":5},"endLoc":{"line":302,"col":4},"count":1,"ignored":0}],"branches":[{"startLoc":{"line":297,"col":11},"endLoc":{"line":297,"col":38},"trueCount":1,"falseCount":8,"group":[],"ignored":0}],"ignored":0,"index":34},{"name":"EditorViewModel.moveLayer","count":1,"regions":[{"startLoc":{"line":304,"col":3},"endLoc":{"line":338,"col":4},"count":1,"ignored":0},{"startLoc":{"line":318,"col":12},"endLoc":{"line":324,"col":6},"count":1,"ignored":0},{"startLoc":{"line":333,"col":5},"endLoc":{"line":338,"col":4},"count":1,"ignored":0},{"startLoc":{"line":320,"col":12},"endLoc":{"line":324,"col":6},"count":1,"ignored":0},{"startLoc":{"line":306,"col":26},"endLoc":{"line":308,"col":6},"count":0,"ignored":0},{"startLoc":{"line":311,"col":20},"endLoc":{"line":313,"col":6},"count":0,"ignored":0},{"startLoc":{"line":316,"col":36},"endLoc":{"line":318,"col":6},"count":0,"ignored":0},{"startLoc":{"line":318,"col":45},"endLoc":{"line":320,"col":6},"count":0,"ignored":0},{"startLoc":{"line":320,"col":44},"endLoc":{"line":322,"col":6},"count":1,"ignored":0},{"startLoc":{"line":322,"col":12},"endLoc":{"line":324,"col":6},"count":0,"ignored":0},{"startLoc":{"line":325,"col":31},"endLoc":{"line":327,"col":6},"count":0,"ignored":0},{"startLoc":{"line":330,"col":30},"endLoc":{"line":332,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":306,"col":9},"endLoc":{"line":306,"col":24},"trueCount":0,"falseCount":1,"group":[],"ignored":0},{"startLoc":{"line":311,"col":9},"endLoc":{"line":311,"col":18},"trueCount":0,"falseCount":1,"group":[],"ignored":0},{"startLoc":{"line":316,"col":9},"endLoc":{"line":316,"col":34},"trueCount":0,"falseCount":1,"group":[],"ignored":0},{"startLoc":{"line":318,"col":16},"endLoc":{"line":318,"col":43},"trueCount":0,"falseCount":1,"group":[],"ignored":0},{"startLoc":{"line":320,"col":16},"endLoc":{"line":320,"col":42},"trueCount":1,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":325,"col":9},"endLoc":{"line":325,"col":29},"trueCount":0,"falseCount":1,"group":[],"ignored":0},{"startLoc":{"line":330,"col":9},"endLoc":{"line":330,"col":28},"trueCount":0,"falseCount":1,"group":[],"ignored":0}],"ignored":0,"index":35},{"name":"EditorViewModel.toggleVisibility","count":0,"regions":[{"startLoc":{"line":340,"col":3},"endLoc":{"line":354,"col":4},"count":0,"ignored":0},{"startLoc":{"line":349,"col":5},"endLoc":{"line":354,"col":4},"count":0,"ignored":0},{"startLoc":{"line":342,"col":26},"endLoc":{"line":344,"col":6},"count":0,"ignored":0},{"startLoc":{"line":346,"col":26},"endLoc":{"line":348,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":342,"col":9},"endLoc":{"line":342,"col":24},"trueCount":0,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":346,"col":9},"endLoc":{"line":346,"col":24},"trueCount":0,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":352,"col":18},"endLoc":{"line":352,"col":48},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":36},{"name":"EditorViewModel.renameScheme","count":0,"regions":[{"startLoc":{"line":356,"col":3},"endLoc":{"line":371,"col":4},"count":0,"ignored":0},{"startLoc":{"line":368,"col":5},"endLoc":{"line":371,"col":4},"count":0,"ignored":0},{"startLoc":{"line":358,"col":26},"endLoc":{"line":360,"col":6},"count":0,"ignored":0},{"startLoc":{"line":362,"col":31},"endLoc":{"line":364,"col":6},"count":0,"ignored":0},{"startLoc":{"line":365,"col":30},"endLoc":{"line":367,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":358,"col":9},"endLoc":{"line":358,"col":24},"trueCount":0,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":362,"col":9},"endLoc":{"line":362,"col":29},"trueCount":0,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":365,"col":9},"endLoc":{"line":365,"col":28},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":37},{"name":"EditorViewModel.createScheme","count":1,"regions":[{"startLoc":{"line":373,"col":3},"endLoc":{"line":392,"col":4},"count":1,"ignored":0},{"startLoc":{"line":384,"col":5},"endLoc":{"line":392,"col":4},"count":0,"ignored":0},{"startLoc":{"line":374,"col":55},"endLoc":{"line":376,"col":6},"count":1,"ignored":0},{"startLoc":{"line":378,"col":31},"endLoc":{"line":380,"col":6},"count":0,"ignored":0},{"startLoc":{"line":381,"col":30},"endLoc":{"line":383,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":374,"col":9},"endLoc":{"line":374,"col":53},"trueCount":1,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":378,"col":9},"endLoc":{"line":378,"col":29},"trueCount":0,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":381,"col":9},"endLoc":{"line":381,"col":28},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":38},{"name":"EditorViewModel.duplicateScheme","count":0,"regions":[{"startLoc":{"line":394,"col":3},"endLoc":{"line":417,"col":4},"count":0,"ignored":0},{"startLoc":{"line":412,"col":5},"endLoc":{"line":417,"col":4},"count":0,"ignored":0},{"startLoc":{"line":408,"col":5},"endLoc":{"line":411,"col":6},"count":0,"ignored":0},{"startLoc":{"line":395,"col":55},"endLoc":{"line":397,"col":6},"count":0,"ignored":0},{"startLoc":{"line":399,"col":26},"endLoc":{"line":401,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":395,"col":9},"endLoc":{"line":395,"col":53},"trueCount":0,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":399,"col":9},"endLoc":{"line":399,"col":24},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":39},{"name":"EditorViewModel.deleteScheme","count":0,"regions":[{"startLoc":{"line":419,"col":3},"endLoc":{"line":434,"col":4},"count":0,"ignored":0},{"startLoc":{"line":431,"col":5},"endLoc":{"line":434,"col":4},"count":0,"ignored":0},{"startLoc":{"line":420,"col":45},"endLoc":{"line":422,"col":6},"count":0,"ignored":0},{"startLoc":{"line":424,"col":20},"endLoc":{"line":426,"col":6},"count":0,"ignored":0},{"startLoc":{"line":428,"col":47},"endLoc":{"line":430,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":420,"col":9},"endLoc":{"line":420,"col":43},"trueCount":0,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":424,"col":9},"endLoc":{"line":424,"col":18},"trueCount":0,"falseCount":0,"group":[],"ignored":0},{"startLoc":{"line":428,"col":9},"endLoc":{"line":428,"col":45},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":40},{"name":"EditorViewModel.switchScheme","count":0,"regions":[{"startLoc":{"line":436,"col":3},"endLoc":{"line":444,"col":4},"count":0,"ignored":0},{"startLoc":{"line":440,"col":5},"endLoc":{"line":444,"col":4},"count":0,"ignored":0},{"startLoc":{"line":437,"col":49},"endLoc":{"line":439,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":437,"col":9},"endLoc":{"line":437,"col":47},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":41},{"name":"EditorViewModel.schemeIndex","count":0,"regions":[{"startLoc":{"line":446,"col":3},"endLoc":{"line":453,"col":4},"count":0,"ignored":0},{"startLoc":{"line":447,"col":5},"endLoc":{"line":451,"col":6},"count":0,"ignored":0},{"startLoc":{"line":448,"col":48},"endLoc":{"line":450,"col":8},"count":0,"ignored":0},{"startLoc":{"line":452,"col":5},"endLoc":{"line":453,"col":4},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":448,"col":11},"endLoc":{"line":448,"col":46},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":42},{"name":"EditorViewModel.setGridSnap","count":1,"regions":[{"startLoc":{"line":455,"col":3},"endLoc":{"line":457,"col":4},"count":1,"ignored":0},{"startLoc":{"line":456,"col":5},"endLoc":{"line":457,"col":4},"count":1,"ignored":0}],"branches":[],"ignored":0,"index":43},{"name":"EditorViewModel.setShowGrid","count":0,"regions":[{"startLoc":{"line":459,"col":3},"endLoc":{"line":461,"col":4},"count":0,"ignored":0},{"startLoc":{"line":460,"col":5},"endLoc":{"line":461,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":44},{"name":"EditorViewModel.setDefaultBaseMap","count":0,"regions":[{"startLoc":{"line":463,"col":3},"endLoc":{"line":465,"col":4},"count":0,"ignored":0},{"startLoc":{"line":464,"col":5},"endLoc":{"line":465,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":45},{"name":"EditorViewModel.updateSettings","count":0,"regions":[{"startLoc":{"line":467,"col":3},"endLoc":{"line":469,"col":4},"count":0,"ignored":0},{"startLoc":{"line":468,"col":5},"endLoc":{"line":469,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":46},{"name":"EditorViewModel.applyDefaultBaseMap","count":0,"regions":[{"startLoc":{"line":471,"col":3},"endLoc":{"line":479,"col":4},"count":0,"ignored":0},{"startLoc":{"line":476,"col":5},"endLoc":{"line":479,"col":4},"count":0,"ignored":0},{"startLoc":{"line":473,"col":26},"endLoc":{"line":475,"col":6},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":473,"col":9},"endLoc":{"line":473,"col":24},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":47},{"name":"EditorViewModel.overlapCount","count":0,"regions":[{"startLoc":{"line":481,"col":3},"endLoc":{"line":487,"col":4},"count":0,"ignored":0},{"startLoc":{"line":483,"col":26},"endLoc":{"line":485,"col":6},"count":0,"ignored":0},{"startLoc":{"line":486,"col":5},"endLoc":{"line":487,"col":4},"count":0,"ignored":0}],"branches":[{"startLoc":{"line":483,"col":9},"endLoc":{"line":483,"col":24},"trueCount":0,"falseCount":0,"group":[],"ignored":0}],"ignored":0,"index":48},{"name":"EditorViewModel.resetToDemo","count":0,"regions":[{"startLoc":{"line":489,"col":3},"endLoc":{"line":493,"col":4},"count":0,"ignored":0},{"startLoc":{"line":490,"col":5},"endLoc":{"line":493,"col":4},"count":0,"ignored":0}],"branches":[],"ignored":0,"index":49}],"exeLine":{"0":1,"1":2,"2":3,"3":4,"4":5,"5":6,"6":7,"7":8,"8":9,"9":10,"10":11,"11":12,"12":13,"13":16,"14":17,"15":18,"16":19,"17":20,"18":22,"19":23,"20":24,"21":25,"22":26,"23":27,"24":30,"25":31,"26":34,"27":35,"28":43,"29":44,"30":45,"31":46,"32":47,"33":49,"34":50,"35":51,"36":52,"37":53,"38":56,"39":57,"40":60,"41":61,"42":62,"43":63,"44":66,"45":67,"46":70,"47":71,"48":74,"49":75,"50":76,"51":77,"52":79,"53":82,"54":83,"55":84,"56":85,"57":87,"58":88,"59":91,"60":92,"61":95,"62":96,"63":97,"64":100,"65":101,"66":104,"67":105,"68":106,"69":107,"70":108,"71":109,"72":114,"73":115,"74":116,"75":117,"76":118,"77":120,"78":123,"79":124,"80":125,"81":126,"82":129,"83":130,"84":131,"85":132,"86":135,"87":136,"88":137,"89":138,"90":142,"91":143,"92":146,"93":147,"94":150,"95":151,"96":154,"97":155,"98":158,"99":159,"100":162,"101":163,"102":166,"103":167,"104":170,"105":171,"106":172,"107":173,"108":175,"109":176,"110":177,"111":178,"112":179,"113":180,"114":181,"115":182,"116":183,"117":184,"118":185,"119":186,"120":187,"121":188,"122":189,"123":190,"124":193,"125":194,"126":195,"127":196,"128":198,"129":199,"130":200,"131":202,"132":203,"133":204,"134":205,"135":206,"136":207,"137":208,"138":210,"139":211,"140":212,"141":213,"142":214,"143":218,"144":219,"145":220,"146":221,"147":223,"148":224,"149":225,"150":227,"151":228,"152":229,"153":230,"154":231,"155":232,"156":233,"157":234,"158":235,"159":236,"160":237,"161":238,"162":239,"163":240,"164":243,"165":244,"166":245,"167":246,"168":248,"169":249,"170":250,"171":252,"172":253,"173":254,"174":256,"175":257,"176":258,"177":259,"178":260,"179":261,"180":262,"181":263,"182":264,"183":265,"184":268,"185":269,"186":272,"187":273,"188":274,"189":275,"190":277,"191":278,"192":279,"193":281,"194":282,"195":283,"196":284,"197":286,"198":287,"199":288,"200":289,"201":291,"202":292,"203":295,"204":296,"205":297,"206":298,"207":301,"208":304,"209":305,"210":306,"211":307,"212":309,"213":310,"214":311,"215":312,"216":314,"217":315,"218":316,"219":317,"220":318,"221":319,"222":320,"223":321,"224":322,"225":323,"226":325,"227":326,"228":328,"229":329,"230":330,"231":331,"232":333,"233":334,"234":335,"235":336,"236":337,"237":340,"238":341,"239":342,"240":343,"241":345,"242":346,"243":347,"244":349,"245":350,"246":351,"247":352,"248":353,"249":356,"250":357,"251":358,"252":359,"253":361,"254":362,"255":363,"256":365,"257":366,"258":368,"259":369,"260":370,"261":373,"262":374,"263":375,"264":377,"265":378,"266":379,"267":381,"268":382,"269":384,"270":385,"271":386,"272":387,"273":388,"274":389,"275":390,"276":391,"277":394,"278":395,"279":396,"280":398,"281":399,"282":400,"283":402,"284":403,"285":404,"286":405,"287":406,"288":407,"289":408,"290":409,"291":410,"292":412,"293":413,"294":414,"295":415,"296":416,"297":419,"298":420,"299":421,"300":423,"301":424,"302":425,"303":427,"304":428,"305":429,"306":431,"307":432,"308":433,"309":436,"310":437,"311":438,"312":440,"313":441,"314":442,"315":443,"316":446,"317":447,"318":448,"319":449,"320":452,"321":455,"322":456,"323":459,"324":460,"325":463,"326":464,"327":467,"328":468,"329":471,"330":472,"331":473,"332":474,"333":476,"334":477,"335":478,"336":481,"337":482,"338":483,"339":484,"340":486,"341":489,"342":490,"343":491,"344":492},"summary":{"lines":{"total":323,"covered":169,"pct":52.32,"executedLineCount":[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,0,-1,8,0,8,8,8,8,-1,-1,9,9,-1,-1,3,3,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,9,9,9,9,9,-1,-1,1,1,-1,-1,0,0,0,0,-1,-1,31,31,-1,-1,0,0,-1,-1,2,2,2,0,-1,2,-1,-1,0,0,0,0,-1,0,0,-1,-1,0,0,-1,-1,3,3,3,-1,-1,8,8,-1,-1,12,12,12,4,4,1,-1,-1,-1,-1,8,8,8,12,12,-1,8,-1,-1,3,3,3,3,-1,-1,1,1,1,1,-1,-1,4,4,4,4,-1,-1,-1,0,0,-1,-1,0,0,-1,-1,1,1,-1,-1,1,1,-1,-1,0,0,-1,-1,0,0,-1,-1,0,0,-1,-1,3,3,3,0,-1,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,-1,-1,2,2,2,0,-1,2,2,0,-1,2,2,2,2,2,2,0,-1,2,2,2,2,2,-1,-1,-1,1,1,1,0,-1,1,1,0,-1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,-1,-1,2,2,2,0,-1,2,2,0,-1,2,2,1,-1,1,1,1,1,1,1,1,1,1,1,-1,-1,0,0,-1,-1,1,1,1,0,-1,1,1,1,-1,1,1,0,0,-1,1,1,0,0,-1,0,0,-1,-1,2,9,9,1,-1,-1,1,-1,-1,1,1,1,0,-1,1,1,1,0,-1,1,1,1,0,1,0,1,1,0,0,-1,1,0,-1,1,1,1,0,-1,1,1,1,1,1,-1,-1,0,0,0,0,-1,0,0,0,-1,0,0,0,0,0,-1,-1,0,0,0,0,-1,0,0,0,-1,0,0,-1,0,0,0,-1,-1,1,1,1,-1,1,0,0,-1,0,0,-1,0,0,0,0,0,0,0,0,-1,-1,0,0,0,-1,0,0,0,-1,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,-1,-1,0,0,0,-1,0,0,0,-1,0,0,0,-1,0,0,0,-1,-1,0,0,0,-1,0,0,0,0,-1,-1,0,0,0,0,-1,-1,0,-1,-1,1,1,-1,-1,0,0,-1,-1,0,0,-1,-1,0,0,-1,-1,0,0,0,0,-1,0,0,0,-1,-1,0,0,0,0,-1,0,-1,-1,0,0,0,0,-1,-1,-1]},"functions":{"total":50,"covered":26,"pct":52},"branches":{"total":88,"covered":28,"pct":31.82}}},"title":"EditorViewModel.ets.html","relativeHome":"../index.html"};
+    }
+  };
+
+  const app = Vue.createApp(App);
+  app.use(ElementPlus);
+  app.mount("#app");
+
+  window.onload = function () {
+    prettyPrint();
+  }
+</script>
+
+<style scoped>
+  table.coverage {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 0 0;
+    padding: 0;
+  }
+
+  table.coverage td {
+    margin: 0;
+    padding: 0;
+    vertical-align: top;
+  }
+
+  table.coverage td.line-count {
+    width: 12%;
+    text-align: right;
+    padding: 0 5px 0 20px;
+  }
+
+  table.coverage td.line-coverage {
+    text-align: right;
+    padding-right: 10px;
+    min-width: 20px;
+  }
+
+  table.coverage td span.cline-any {
+    display: inline-block;
+    padding: 0 5px;
+    width: 100%;
+    height: 18px;
+  }
+
+  .low,
+  .cline-no {
+    background: #FCE1E5
+  }
+
+  .high,
+  .cline-yes {
+    background: rgb(230, 245, 208)
+  }
+
+  span.cline-neutral {
+    background: #eaeaea;
+  }
+
+  pre.prettyprint {
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .el-main {
+    box-sizing: border-box;
+    display: block;
+    flex: 1;
+    flex-basis: auto;
+    overflow: auto;
+    padding: var(--el-main-padding)
+  }
+
+  .el-container {
+    min-height: 100vh;
+    height: 100%;
+  }
+
+  .footer {
+    font-size: small;
+  }
+
+  .el-row {
+    margin-bottom: 20px;
+  }
+
+  .el-row:last-child {
+    margin-bottom: 0;
+  }
+
+  .el-col {
+    border-radius: 4px;
+  }
+
+  .green {
+    color: var(--el-color-success);
+  }
+
+  .red {
+    color: var(--el-color-error);
+  }
+
+  .linenums li {
+    height: 18px;
+    line-height: 18px;
+  }
+
+  li.L0,
+  li.L1,
+  li.L2,
+  li.L3,
+  li.L5,
+  li.L6,
+  li.L7,
+  li.L8 {
+    list-style-type: decimal
+  }
+
+  .el-col-5 {
+    max-width: 100%;
+  }
+
+  .el-col-3 {
+    max-width: 100%;
+  }
+
+</style>
+
+</html>

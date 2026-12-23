@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/EditorPage",
+    "pages/LayersPage",
+    "pages/SchemesPage",
+    "pages/SettingsPage",
+    "pages/AboutPage"
+  ]
+}
