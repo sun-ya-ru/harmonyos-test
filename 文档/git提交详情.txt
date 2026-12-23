@@ -1,0 +1,129 @@
+bc33842 fix: 修复编辑器工具条在宽屏下被画布遮挡
+ entry/src/main/ets/pages/EditorPage.ets |  14 ++++++++------
+ screenshots/02-editor.jpg               | Bin 192347 -> 194343 bytes
+ 2 files changed, 8 insertions(+), 6 deletions(-)
+
+033187b docs: 补充触控目标提交记录
+ docs/report-material.md | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+c12e246 style: 统一主要触控目标为 44vp 并更新六张截图
+ entry/src/main/ets/components/LayerRow.ets   |   6 +++---
+ entry/src/main/ets/components/ObjectChip.ets |   2 +-
+ entry/src/main/ets/components/TopBar.ets     |   2 +-
+ entry/src/main/ets/pages/EditorPage.ets      |  24 ++++++++++++------------
+ entry/src/main/ets/pages/SchemesPage.ets     |  20 ++++++++++----------
+ screenshots/02-editor.jpg                    | Bin 192853 -> 192347 bytes
+ screenshots/03-layers.jpg                    | Bin 134480 -> 127320 bytes
+ screenshots/04-schemes.jpg                   | Bin 135955 -> 136511 bytes
+ 8 files changed, 27 insertions(+), 27 deletions(-)
+
+2c20b1b docs: 修正文档提交说明
+ docs/report-material.md | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+f089331 docs: 校正报告中的提交记录与行号
+ docs/report-material.md | 18 ++++--------------
+ 1 file changed, 4 insertions(+), 14 deletions(-)
+
+41e736e chore: 补充 entry 模块依赖、Mock 配置与忽略文件
+ entry/.gitignore                 |  6 ++++++
+ entry/oh-package.json5           | 10 ++++++++++
+ entry/src/mock/mock-config.json5 |  2 ++
+ 3 files changed, 18 insertions(+)
+
+468580d docs: 补充需求、架构、报告素材与六张离屏截图
+ README.md                                          | 103 ++++++
+ docs/report-material.md                            | 412 +++++++++++++++++++++
+ ...236\266\346\236\204\350\257\264\346\230\216.md" | 134 +++++++
+ ...261\202\350\257\264\346\230\216\344\271\246.md" | 241 ++++++++++++
+ screenshots/01-home.jpg                            | Bin 0 -> 156843 bytes
+ screenshots/02-editor.jpg                          | Bin 0 -> 192853 bytes
+ screenshots/03-layers.jpg                          | Bin 0 -> 134480 bytes
+ screenshots/04-schemes.jpg                         | Bin 0 -> 135955 bytes
+ screenshots/05-settings.jpg                        | Bin 0 -> 132126 bytes
+ screenshots/06-about.jpg                           | Bin 0 -> 163523 bytes
+ screenshots/shots.txt                              |   6 +
+ 11 files changed, 896 insertions(+)
+
+7ee3a77 test: 覆盖正常、边界、异常场景的 18 条本地单元测试
+ entry/src/test/Editor.test.ets      | 123 ++++++++++++++++++++++++++++++++++++
+ entry/src/test/Geometry.test.ets    |  42 ++++++++++++
+ entry/src/test/List.test.ets        |   9 +++
+ entry/src/test/Persistence.test.ets |  46 ++++++++++++++
+ 4 files changed, 220 insertions(+)
+
+b581a12 feat: 完成六个独立页面与路由导航
+ entry/src/main/ets/pages/AboutPage.ets    | 249 ++++++++++++++
+ entry/src/main/ets/pages/EditorPage.ets   | 551 ++++++++++++++++++++++++++++++
+ entry/src/main/ets/pages/Index.ets        | 379 ++++++++++++++++++++
+ entry/src/main/ets/pages/LayersPage.ets   | 265 ++++++++++++++
+ entry/src/main/ets/pages/SchemesPage.ets  | 487 ++++++++++++++++++++++++++
+ entry/src/main/ets/pages/SettingsPage.ets | 375 ++++++++++++++++++++
+ 6 files changed, 2306 insertions(+)
+
+425afef feat: 实现画布手势、物件库、图层行与方案缩略图组件
+ entry/src/main/ets/components/CanvasBoard.ets | 303 ++++++++++++++++++++++++++
+ entry/src/main/ets/components/LayerRow.ets    |  98 +++++++++
+ entry/src/main/ets/components/ObjectChip.ets  |  52 +++++
+ entry/src/main/ets/components/SchemeThumb.ets |  54 +++++
+ entry/src/main/ets/components/TopBar.ets      |  71 ++++++
+ 5 files changed, 578 insertions(+)
+
+87da8e0 feat: 实现编辑器 ViewModel 与应用级单例装配
+ entry/src/main/ets/entryability/EntryAbility.ets |  45 +++
+ entry/src/main/ets/viewmodel/AppContext.ets      | 138 +++++++
+ entry/src/main/ets/viewmodel/EditorViewModel.ets | 494 +++++++++++++++++++++++
+ 3 files changed, 677 insertions(+)
+
+0cb0103 feat: 实现 Preferences 仓储、JSON 编解码与示例工作区
+ entry/src/main/ets/repository/DemoSeed.ets         |  73 +++++++
+ .../main/ets/repository/IWorkspaceRepository.ets   |  11 +
+ .../ets/repository/InMemoryWorkspaceRepository.ets |  41 ++++
+ .../repository/PreferencesWorkspaceRepository.ets  |  49 +++++
+ entry/src/main/ets/repository/WorkspaceCodec.ets   | 221 +++++++++++++++++++++
+ 5 files changed, 395 insertions(+)
+
+cbb4d9b feat: 实现几何钳制、命令栈与布局校验纯逻辑引擎
+ entry/src/main/ets/engine/CommandStack.ets    |  86 ++++++++++++++++++++
+ entry/src/main/ets/engine/Geometry.ets        | 108 +++++++++++++++++++++++++
+ entry/src/main/ets/engine/LayoutValidator.ets | 110 ++++++++++++++++++++++++++
+ 3 files changed, 304 insertions(+)
+
+b946a4f feat: 建立物件、方案、工作区领域模型与两种底图
+ entry/src/main/ets/model/BaseMaps.ets     |  63 ++++++++++
+ entry/src/main/ets/model/LayoutObject.ets |  58 +++++++++
+ entry/src/main/ets/model/Scheme.ets       |  76 ++++++++++++
+ entry/src/main/ets/model/Types.ets        | 194 ++++++++++++++++++++++++++++++
+ entry/src/main/ets/model/Workspace.ets    |  72 +++++++++++
+ 5 files changed, 463 insertions(+)
+
+4beb256 chore: 初始化方寸 HarmonyOS Stage 工程与品牌资源
+ .gitignore                                         |  12 +++++
+ AppScope/app.json5                                 |  11 +++++
+ AppScope/resources/base/element/string.json        |   8 ++++
+ AppScope/resources/base/media/background.png       | Bin 0 -> 91942 bytes
+ AppScope/resources/base/media/foreground.png       | Bin 0 -> 15325 bytes
+ AppScope/resources/base/media/layered_image.json   |   7 +++
+ build-profile.json5                                |  42 +++++++++++++++++
+ code-linter.json5                                  |  32 +++++++++++++
+ entry/build-profile.json5                          |  33 ++++++++++++++
+ entry/hvigorfile.ts                                |   6 +++
+ entry/obfuscation-rules.txt                        |  23 ++++++++++
+ .../ets/entrybackupability/EntryBackupAbility.ets  |  16 +++++++
+ entry/src/main/module.json5                        |  50 +++++++++++++++++++++
+ entry/src/main/resources/base/element/color.json   |   8 ++++
+ entry/src/main/resources/base/element/float.json   |   8 ++++
+ entry/src/main/resources/base/element/string.json  |  16 +++++++
+ entry/src/main/resources/base/media/background.png | Bin 0 -> 91942 bytes
+ entry/src/main/resources/base/media/foreground.png | Bin 0 -> 8805 bytes
+ .../main/resources/base/media/layered_image.json   |   7 +++
+ entry/src/main/resources/base/media/startIcon.png  | Bin 0 -> 14062 bytes
+ .../main/resources/base/profile/backup_config.json |   3 ++
+ .../main/resources/base/profile/main_pages.json    |  10 +++++
+ entry/src/main/resources/dark/element/color.json   |   8 ++++
+ hvigor/hvigor-config.json5                         |  23 ++++++++++
+ hvigorfile.ts                                      |   6 +++
+ oh-package-lock.json5                              |  28 ++++++++++++
+ oh-package.json5                                   |  10 +++++
+ 27 files changed, 367 insertions(+)
